@@ -1,3 +1,9 @@
+zfs-linux (2.4.4-4arter97) nodistro; urgency=medium
+
+  * Important fixes from 2.4.5 candidate backported.
+
+ -- Juhyung Park <qkrwngud825@gmail.com>  Sun, 22 Nov 2026 02:58:00 +0900
+
 zfs-linux (2.4.4-3arter97) nodistro; urgency=medium
 
   * Linux 7.3 compat.
