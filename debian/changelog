@@ -1,8 +1,8 @@
-zfs-linux (2.4.4-1arter97) nodistro; urgency=medium
+zfs-linux (2.4.5-1arter97) nodistro; urgency=medium
 
-  * 2.4.4
+  * 2.4.5
 
- -- Juhyung Park <qkrwngud825@gmail.com>  Mon, 24 Aug 2026 07:04:00 +0900
+ -- Juhyung Park <qkrwngud825@gmail.com>  Fri, 04 Dec 2026 05:16:00 +0900
 
 zfs-linux (2.4.4-1) unstable; urgency=high
 
